@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-openai
+langchain-community
+python-dotenv
+faiss-cpu
+pypdf
+unstructured
+python-pptx
+beautifulsoup4
+tiktoken
+lxml
+
